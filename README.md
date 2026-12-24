@@ -1,123 +1,123 @@
-# Solar Eclipse
+# solar eclipse
 
-**Solar Eclipse** is a modern, client-side Gorilla Tag mod menu built on the Stupid Template. It features a world-space uGUI menu with procedural rounded/gradient sprites, 20 theme presets, an always-on Quick Monitor Panel on the in-game computer monitor, a matching desktop overlay, and a large collection of movement, advantage, overpowered, safety, visual, and legacy mods — all client-side with no new RPCs beyond what the game's own GorillaComputer already uses.
+**solar eclipse** is a modern, client-side gorilla tag mod menu built on the stupid template. it features a world-space ugui menu with procedural rounded/gradient sprites, 20 theme presets, an always-on quick monitor panel on the in-game computermonitor screen, a matching desktop overlay, and a large collection of movement, advantage, overpowered, safety, visual, and legacy mods — all client-side with no new rpcs beyond what the game's own gorillacomputer already uses.
 
-## Preview Images
-<img width="495" height="316" alt="Screenshot 2026-12-24 163539" src="https://github.com/user-attachments/assets/4d028daa-da9d-4e5a-a3bf-35bb0e2adf9a" />
-<img width="250" alt="Screenshot 2026-12-24 163549" src="https://github.com/user-attachments/assets/a8dd1b9a-efe9-4c7d-854d-666330c48f9f" />
+## preview images
+<img width="495" height="316" alt="screenshot 2026-12-24 163539" src="https://github.com/user-attachments/assets/4d028daa-da9d-4e5a-a3bf-35bb0e2adf9a" />
+<img width="250" alt="screenshot 2026-12-24 163549" src="https://github.com/user-attachments/assets/a8dd1b9a-efe9-4c7d-854d-666330c48f9f" />
 
-## Menu Name
-**Solar Eclipse** (configurable in `PluginInfo.cs`)
+## menu name
+**solar eclipse** (configurable in `plugininfo.cs`)
 
-## Installation
+## installation
 
-1. Download or clone this repository
-2. Change your `<GamePath>` (Gorilla Tag directory) in `Directory.Build.props` if required
-3. Change the menu name in `PluginInfo.cs` if desired
-4. Edit the menu visuals in `Menu/Settings.cs` and `Classes/ModernUI.cs`
-5. Add buttons in `Menu/Buttons.cs`
-6. Build with `dotnet build SolarEclipse.csproj -p:CI=TRUE -t:Rebuild -v:quiet` or `Ctrl` + `Shift` + `B` in Visual Studio — the DLL is copied to your plugins folder automatically unless `CI=TRUE` is set
-7. Launch Gorilla Tag — the menu appears when you open your wrist computer
+1. download or clone this repository
+2. change your `<gamepath>` (gorilla tag directory) in `directory.build.props` if required
+3. change the menu name in `plugininfo.cs` if desired
+4. edit the menu visuals in `menu/settings.cs` and `classes/modernui.cs`
+5. add buttons in `menu/buttons.cs`
+6. build with `dotnet build solareclipse.csproj -p:ci=true -t:rebuild -v:quiet` or `ctrl` + `shift` + `b` in visual studio — the dll is copied to your plugins folder automatically unless `ci=true` is set
+7. launch gorilla tag — the menu appears when you open your wrist computer
 
-## Menu Controls
+## menu controls
 
-**VR (default):** Hold your wrist computer button to open/close the menu. Tap buttons with either hand. The menu floats in front of your holding hand.
+**vr (default):** hold your wrist computer button to open/close the menu. tap buttons with either hand. the menu floats in front of your holding hand.
 
-**Desktop/Keyboard:** Hold the keyboard button (`Q` by default) to open the menu on screen. Left-click buttons with your mouse.
+**desktop/keyboard:** hold the keyboard button (`q` by default) to open the menu on screen. left-click buttons with your mouse.
 
-## Features
+## features
 
-### Modern World-Space Menu
-- Procedural rounded/gradient sliced sprites, shadow/glow, TextMeshPro text (Bahnschrift Bold/Regular, fallback Segoe UI → Arial → TMP default)
-- Invisible `BoxCollider` trigger hitboxes under the menu root (layer 0 keyboard mode / layer 2 VR mode)
-- Menu held 15 cm in front of the holding hand so it no longer clips through your palm/fingers
-- Hitbox front faces sit flush with the visible panel so taps trigger on contact
+### modern world-space menu
+- procedural rounded/gradient sliced sprites, shadow/glow, textmeshpro text (bahnschrift bold/regular, fallback segoe ui → arial → tmp default)
+- invisible boxcollider trigger hitboxes under the menu root (layer 0 keyboard mode / layer 2 vr mode)
+- menu held 15 cm in front of the holding hand so it no longer clips through your palm/fingers
+- hitbox front faces sit flush with the visible panel so taps trigger on contact
 
-### 20 Theme Presets
-Solar Eclipse, Midnight, Neon Grape, Cyber Lime, Crimson, Oceanic, Sunset, Glacier, Royal Gold, Emerald, Cotton Candy, Monochrome, Vaporwave, Amber, Blood Moon, Arctic, Paper, Toxic, Cobalt, Aurora
+### 20 theme presets
+solar eclipse, midnight, neon grape, cyber lime, crimson, oceanic, sunset, glacier, royal gold, emerald, cotton candy, monochrome, vaporwave, amber, blood moon, arctic, paper, toxic, cobalt, aurora
 
-Change themes in **Settings → Theme Presets [20]** or cycle quickly with **Settings → Next Theme**.
+change themes in **settings → theme presets [20]** or cycle quickly with **settings → next theme**.
 
-### Quick Monitor Panel (Always-On Computer Monitor)
-A compact always-on dashboard drawn on the active GorillaComputer monitor screen. Follows the monitor's screen rect and rebuilds with the active theme.
-Interaction: left mouse click (desktop) or tap with either hand (VR). Text fields capture physical keyboard while selected (Enter applies, Esc cancels).
+### quick monitor panel (always-on computer monitor)
+a compact always-on dashboard drawn on the active gorillacomputer monitor screen. follows the monitor's screen rect and rebuilds with the active theme.
+interaction: left mouse click (desktop) or tap with either hand (vr). text fields capture physical keyboard while selected (enter applies, esc cancels).
 
-### Desktop Overlay (`Classes/DesktopOverlay.cs`)
-Same Quick Monitor Panel as a **Screen Space - Overlay** canvas on your PC screen, visible at all times — not just when standing at an in-game computer monitor. Sits in the top-right corner (sorting order 100). All buttons delegate to `QuickMonitorUI.Instance`, so drafts and feedback are shared with the monitor panel.
+### desktop overlay (`classes/desktopoverlay.cs`)
+same quick monitor panel as a **screen space - overlay** canvas on your pc screen, visible at all times — not just when standing at an in-game computer monitor. sits in the top-right corner (sorting order 100). all buttons delegate to `quickmonitorui.instance`, so drafts and feedback are shared with the monitor panel.
 
-## Mods by Category
+## mods by category
 
-### Movement Mods
-WASD Move, WASD Fly, Fly, Teleport Gun, Speed Boost, Low Gravity, Super Jump, Glide, Air Jump, Freeze, Key Turn, Quick Turn, Burst Dash, Double Jump, Wall Jump, Wall Slide, Slide, Auto Step, Grapple Pull, Glide Key, Change WASD Speed
+### movement mods
+wasd move, wasd fly, fly, teleport gun, speed boost, low gravity, super jump, glide, air jump, freeze, key turn, quick turn, burst dash, double jump, wall jump, wall slide, slide, auto step, grapple pull, glide key, change wasd speed
 
-### Advantage Mods
-Save Position, Teleport to Saved, Undo Teleport, Dash, Dash Back/Left/Right, Long Jump, High Leap, Sprint Key, Auto Run, Auto Jump, Strafe Boost, Air Control, Save/Teleport Slots 1-5, Teleport Nearest/Farthest Player, Drop to Ground, Long Step, Step Back/Left/Right, Copy Position, Ground Checkpoint, Teleport to Checkpoint, Anchor, Tiny/Small/Big/Giant/Normal Size, Player Count, Nearest Player Distance, Show Speed, Show Heading, Face Nearest Player, Follow Nearest Player, Fall Rescue, Long Arms, Longer Arms, Crazy Arms
+### advantage mods
+save position, teleport to saved, undo teleport, dash, dash back/left/right, long jump, high leap, sprint key, auto run, auto jump, strafe boost, air control, save/teleport slots 1-5, teleport nearest/farthest player, drop to ground, long step, step back/left/right, copy position, ground checkpoint, teleport to checkpoint, anchor, tiny/small/big/giant/normal size, player count, nearest player distance, show speed, show heading, face nearest player, follow nearest player, fall rescue, long arms, longer arms, crazy arms
 
-### Overpowered Mods
-Launch Up, Jetpack, Ground Slam, Zero Gravity, Hyper Speed, Teleport Up, Spin
+### overpowered mods
+launch up, jetpack, ground slam, zero gravity, hyper speed, teleport up, spin
 
-### Safety Mods
-Anti Report Disconnect, Anti Report Alert
+### safety mods
+anti report disconnect, anti report alert
 
-### Visual Mods
-Fullbright, No Fog, Player Tracers, Hand Trails, Hide Body, Player Name Tags, No Shadows, Player Beacons, Player Highlighter
+### visual mods
+fullbright, no fog, player tracers, hand trails, hide body, player name tags, no shadows, player beacons, player highlighter
 
-### Other Mods
-Reset All Mods, Slow Motion, Fast Motion, Show Position, Clear Notifications, Gunlib Fix
+### other mods
+reset all mods, slow motion, fast motion, show position, clear notifications, gunlib fix
 
-### Eclipse Extra Mods (ported & renamed)
-Tag Blaster, Tag Wave, Tag Aura, Tap Tag, Vanish, Spectre, Phase Ray, Restore Ray, Rig Breaker
+### eclipse extra mods (ported & renamed)
+tag blaster, tag wave, tag aura, tap tag, vanish, spectre, phase ray, restore ray, rig breaker
 
-### Legacy Mods (ported from previous menu)
-Legacy Invisible, Legacy Ghost, Legacy Rig Gun, Legacy Grab Rig, Legacy Spaz Rig, Legacy Freeze Limbs, Legacy Paralyze Rig, Legacy Chicken Rig, Legacy Amputate Rig, Legacy Decapitate Rig, Legacy Auto Dance, Legacy Helicopter, Legacy Beyblade, Legacy Noclip, Legacy Tiny Size, Legacy Big Size, Legacy Giant Size, Legacy Normal Size, Legacy Backflip, Legacy Spin Head, Legacy Upside Down Head, Legacy Broken Neck, Legacy Backwards Head, Legacy Sideways Head, Legacy Boop, Legacy Destroy Gun, Legacy Anti Report, Legacy Tag Gun, Legacy Reconnect, Legacy Fly Towards Gun, Legacy Slingshot Fly, Legacy Reverse Velocity, Legacy Bird Fly, Legacy Iron Man, Legacy Spider Man, Legacy Wall Walk, Legacy Bunny Hop, Legacy Strafe, Legacy Air Swim, Legacy Flick Jump, Legacy Tag All, Legacy Tag Aura, Legacy Fake Report Menu, Legacy Head Bang, Legacy Flip Hands, Legacy Remove Blindfold, Legacy Chams/Xray/NameTags/PlayerTracers (stubs)
+### legacy mods (ported from previous menu)
+legacy invisible, legacy ghost, legacy rig gun, legacy grab rig, legacy spaz rig, legacy freeze limbs, legacy paralyze rig, legacy chicken rig, legacy amputate rig, legacy decapitate rig, legacy auto dance, legacy helicopter, legacy beyblade, legacy noclip, legacy tiny size, legacy big size, legacy giant size, legacy normal size, legacy backflip, legacy spin head, legacy upside down head, legacy broken neck, legacy backwards head, legacy sideways head, legacy boop, legacy destroy gun, legacy anti report, legacy tag gun, legacy reconnect, legacy fly towards gun, legacy slingshot fly, legacy reverse velocity, legacy bird fly, legacy iron man, legacy spider man, legacy wall walk, legacy bunny hop, legacy strafe, legacy air swim, legacy flick jump, legacy tag all, legacy tag aura, legacy fake report menu, legacy head bang, legacy flip hands, legacy remove blindfold, legacy chams/xray/nametags/playertracers (stubs)
 
-## Technical Notes
+## technical notes
 
-- **Client-side only:** All mods run locally. No new RPCs or network calls beyond what the game's own `GorillaComputer` already does.
-- **BepInEx AssemblyPublicizer:** Enabled in `SolarEclipse.csproj` for `Assembly-CSharp` so the panel can reuse the computer's own client-side name/room check and color/queue routines.
-- **Build target:** `netstandard2.1`, C# 8 compatible.
-- **Compile-verified:** Logic-reviewed and build-tested. No live VR runtime testing available.
+- **client-side only:** all mods run locally. no new rpcs or network calls beyond what the game's own gorillacomputer already does.
+- **bepinex assemblypublicizer:** enabled in `solareclipse.csproj` for `assembly-csharp` so the panel can reuse the computer's own client-side name/room check and color/queue routines.
+- **build target:** `netstandard2.1`, c# 8 compatible.
+- **compile-verified:** logic-reviewed and build-tested. no live vr runtime testing available.
 
-## File Structure
+## file structure
 
 ```
-SolarEclipse.Menu-v1.0.0/
-├── Plugin.cs                # Plugin entry point, starts Quick Monitor + Desktop Overlay
-├── PluginInfo.cs            # Plugin metadata (name, GUID, version)
-├── SolarEclipse.csproj      # Project file (netstandard2.1, AssemblyPublicizer)
-├── readme.md                # This file
-├── Classes/
-│   ├── ModernUI.cs          # Procedural sprites, 20 theme presets, UI helpers
-│   ├── QuickMonitorUI.cs    # In-game monitor dashboard
-│   ├── DesktopOverlay.cs    # PC screen overlay mirroring Quick Monitor
-│   ├── RigManager.cs        # Rig lookup helpers
-│   ├── ButtonInfo.cs        # Button data structure
-│   ├── ButtonCollider.cs    # Invisible hitbox trigger handler
-│   ├── ColorChanger.cs      # Gradient color cycling
-│   └── ExtGradient.cs       # Gradient sprite generation
-├── Menu/
-│   ├── Main.cs              # Menu creation, positioning, hitboxes
-│   ├── Buttons.cs           # All button definitions by category
-│   └── Settings.cs          # Themes, legacy color sync, misc settings
-├── Mods/
-│   ├── Advantage.cs         # Teleport, save positions, arm reach, size, info
-│   ├── Movement.cs          # WASD, fly, platforms, grapple, freeze, speed
-│   ├── Overpowered.cs       # Launch, jetpack, slam, zero-G, spin
-│   ├── EclipseExtra.cs      # Tag gun/wave/aura/tap, vanish, spectre, phase/restore ray, rig breaker
-│   ├── LegacyMods.cs        # Ported mods from previous menu (rig/fun/visual/safety/room)
-│   ├── Safety.cs            # Anti-report
-│   ├── Visual.cs            # Fullbright, fog, tracers, name tags, beacons, highlighter
-│   ├── Other.cs             # Slow/fast motion, position, notifications, gunlib fix
-│   └── Settings/
-│       └── Movement.cs      # Movement settings (fly speed)
-├── Notifications/
-│   ├── Library.cs           # Notification system
-│   ├── PlayerJoin.cs        # Join notifications
-│   └── PlayerLeave.cs       # Leave notifications
-└── Patches/
-    └── Internal/            # Harmony patches for game integration
+solareclipse.menu-v1.0.0/
+├── plugin.cs                # plugin entry point, starts quick monitor + desktop overlay
+├── plugininfo.cs            # plugin metadata (name, guid, version)
+├── solareclipse.csproj      # project file (netstandard2.1, assemblypublicizer)
+├── readme.md                # this file
+├── classes/
+│   ├── modernui.cs          # procedural sprites, 20 theme presets, ui helpers
+│   ├── quickmonitorui.cs    # in-game monitor dashboard
+│   ├── desktopoverlay.cs    # pc screen overlay mirroring quick monitor
+│   ├── rigmanager.cs        # rig lookup helpers
+│   ├── buttoninfo.cs        # button data structure
+│   ├── buttoncollider.cs    # invisible hitbox trigger handler
+│   ├── colorchanger.cs      # gradient color cycling
+│   └── extgradient.cs       # gradient sprite generation
+├── menu/
+│   ├── main.cs              # menu creation, positioning, hitboxes
+│   ├── buttons.cs           # all button definitions by category
+│   └── settings.cs          # themes, legacy color sync, misc settings
+├── mods/
+│   ├── advantage.cs         # teleport, save positions, arm reach, size, info
+│   ├── movement.cs          # wasd, fly, platforms, grapple, freeze, speed
+│   ├── overpowered.cs       # launch, jetpack, slam, zero-g, spin
+│   ├── eclipseextra.cs      # tag gun/wave/aura/tap, vanish, spectre, phase/restore ray, rig breaker
+│   ├── legacymods.cs        # ported mods from previous menu (rig/fun/visual/safety/room)
+│   ├── safety.cs            # anti-report
+│   ├── visual.cs            # fullbright, fog, tracers, name tags, beacons, highlighter
+│   ├── other.cs             # slow/fast motion, position, notifications, gunlib fix
+│   └── settings/
+│       └── movement.cs      # movement settings (fly speed)
+├── notifications/
+│   ├── library.cs           # notification system
+│   ├── playerjoin.cs        # join notifications
+│   └── playerleave.cs       # leave notifications
+└── patches/
+    └── internal/            # harmony patches for game integration
 ```
 
 ---
 
-**Compile-verified only.** No live VR runtime testing is available. Test in a private room before using in public.
+**compile-verified only.** no live vr runtime testing is available. test in a private room before using in public.
