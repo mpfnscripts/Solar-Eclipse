@@ -2,6 +2,10 @@
 
 **Solar Eclipse** is a modern, client-side Gorilla Tag mod menu built on the Stupid Template. It features a world-space uGUI menu with procedural rounded/gradient sprites, 20 theme presets, an always-on Quick Monitor Panel on the in-game computer monitor, a matching desktop overlay, and a large collection of movement, advantage, overpowered, safety, visual, and legacy mods — all client-side with no new RPCs beyond what the game's own GorillaComputer already uses.
 
+## Preview Images
+<img width="495" height="316" alt="Screenshot 2026-12-24 163539" src="https://github.com/user-attachments/assets/4d028daa-da9d-4e5a-a3bf-35bb0e2adf9a" />
+<img width="744" height="971" alt="Screenshot 2026-12-24 163549" src="https://github.com/user-attachments/assets/a8dd1b9a-efe9-4c7d-854d-666330c48f9f" />
+
 ## Menu Name
 **Solar Eclipse** (configurable in `PluginInfo.cs`)
 
