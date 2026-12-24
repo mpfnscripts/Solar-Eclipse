@@ -4,7 +4,7 @@
 
 ## Preview Images
 <img width="495" height="316" alt="Screenshot 2026-12-24 163539" src="https://github.com/user-attachments/assets/4d028daa-da9d-4e5a-a3bf-35bb0e2adf9a" />
-<img width="744" height="971" alt="Screenshot 2026-12-24 163549" src="https://github.com/user-attachments/assets/a8dd1b9a-efe9-4c7d-854d-666330c48f9f" />
+<img width="250" alt="Screenshot 2026-12-24 163549" src="https://github.com/user-attachments/assets/a8dd1b9a-efe9-4c7d-854d-666330c48f9f" />
 
 ## Menu Name
 **Solar Eclipse** (configurable in `PluginInfo.cs`)
